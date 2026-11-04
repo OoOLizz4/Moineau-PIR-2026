@@ -36,6 +36,13 @@ Lisa : J'ai précisé les métadonnées des données sur le bâti de Montreuil e
 J'ai cherché comment exporter certaines classes du nuage de points en raster avec Cloud Compare et LastTools. Il me manque beaucoup d'élément pour avoir des résultats concluant et les comprendre.  
 Auriane : J'ai lu l'article que Cécile nous à mis dans son mail sur la pollution lumineuse et sonore, l'article n'est pas vraiment utile pour nous car les résultats concernant les oiseaux sont d'une part très généralisés (au taxon entier des oiseaux) et non significatifs.
 J'ai aussi continé les recherches biblio pour définir des distances de zones tampon autour des colonies mais ça n'était pas concluant. Les articles s'intéressent plutôt à la dispersion au site de naissance et non aux distances de déplacement autour des sites de nidification (les seuls articles qui semble en parler sont payant...)
-
+Corinne : 1. J’ai fait des tampons de 100m, 50m et 25m autour des colonies sans les fusionner. 
+             Tampon -> Clip -> Agrégation -> Calculatrice de champ
+              J’ai appliqué ce processus aux 3 tampons pour calculer, pour chacun, la part que représente chaque couche.
+              Analyse : Il y a des classes qui ne sont pas représentées déjà, c’est les cultures et les terres labourées. Après ça semble suivre le même ordre partout. Dans les tampons on a une surreprésentation des batiments (total -> 0.341, tampons -> entre 0.426 et 0.436), plus le tampon est resserré plus la part de zone imperméable est grande alors qu’il se passe le processus inverse pour les feuillus, la pelouse, les zones perméables, broussaille globalement sous représentée dans les tampons mais stable. 
+          2. J’ai téléchargé les données sur le bati. Les entités 1637, 1659 et 1968 avaient des géométries invalides donc je les ai ignorées. J’ai fait un clip sur la zone de montreuil et vincennes. Okay jsp trop comment gérer le fait que les dates soient aussi espacées. Okay, j’ai fait une agrégation sur agebatimaj parce que c’était déjà classifié (0 -> on sait pas, 1851-1918, 1919-1948, 1949-1974, 1975-1981, 1982-1989, 1990-1999, 2000-2006, 2006-2012, 2013+).
+             J’ai refait pareil que ce matin avec les tampons de 25m, 50m et 100m.
+             Résultats semblent significatifs. Très large surreprésentation des bâtiments datant de 1851-1978 dans les tampons par rapport la surface totale par rapport aux bâtiments datant de 1949-1974. 
+             La prochaine fois je veux regarder l'indice de rugosité.
 
 
