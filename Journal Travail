@@ -32,4 +32,5 @@ Auriane : Visualisation des données des colonies et lidar dans Qgis. Recherche 
 
 Mercredi 4 novembre 
 
-Lisa : J'ai précisé les métadonnées des données sur le bâti de Montreuil et Vincennes.  
+Lisa : J'ai précisé les métadonnées des données sur le bâti de Montreuil et Vincennes. 
+J'ai cherché comment exporter certaines classes du nuage de points en raster avec Cloud Compare et LastTools. Il me manque beaucoup d'élément pour avoir des résultats concluant et les comprendre.  
